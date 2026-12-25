@@ -6,7 +6,7 @@
   "tagline": "Anonymous Art Jury Scoring & Shortlist Workflow",
   "siteUrl": "https://blindscore.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 29,
   "checkoutUrl": "https://www.creem.io/payment/prod_3fJuNjic2DFdxkapz9ogZI",
   "supportEmail": "lshizhen56@gmail.com",
@@ -2109,5 +2109,7 @@
   "guides": [
     "weighted-jury-rubric-art-show",
     "juror-workload-review-schedule"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
