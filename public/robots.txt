@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shizhenli.github.io/blindscore/sitemap-index.xml

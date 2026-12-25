@@ -1,0 +1,16 @@
+{
+  "name": "blindscore",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BlindScore — modern calculators and offline spreadsheets for small juried art shows and craft exhibition organizers.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}

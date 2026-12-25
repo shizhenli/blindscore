@@ -1,0 +1,2113 @@
+{
+  "slug": "blindscore",
+  "siteId": "G06-blindscore",
+  "brandName": "BlindScore",
+  "designVariant": "studio-calm",
+  "tagline": "Anonymous Art Jury Scoring & Shortlist Workflow",
+  "siteUrl": "https://blindscore.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 29,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3fJuNjic2DFdxkapz9ogZI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Small Works Blind Jury Workbook",
+  "productShortName": "Blind Jury Workbook",
+  "serviceOnly": false,
+  "niche": "small juried art shows and craft exhibition organizers",
+  "hero": {
+    "eyebrow": "Blind jury scoring for small art shows",
+    "titleHtml": "Fair scores, clean shortlists — <em>without the spreadsheet chaos.</em>",
+    "lead": "BlindScore turns weighted criteria, judge workloads, normalization and entry codes into a transparent jury workflow that artists and volunteers can trust.",
+    "primaryCta": "Try the free rubric calculator",
+    "secondaryCta": "Get the $29 jury workbook",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for small juried shows",
+      "Workbook works offline"
+    ],
+    "chip": "Made for art and craft exhibition organizers",
+    "badgeLabel": "Sample rubric score",
+    "badgeValue": "7.90 / 10",
+    "badgeNote": "weighted score · shortlist above 7.60",
+    "heroAlt": "Art jury score sheets, numbered entry cards and a laptop on a gallery table"
+  },
+  "seo": {
+    "homeTitle": "Art Jury Rubric, Score Normalization & Workload Calculators | BlindScore",
+    "homeDescription": "Free jury calculators for small art shows: weighted rubric scoring, juror workload and review time, z-score normalization, tie-breaker checks and anonymous entry codes — plus a $29 offline workbook.",
+    "proKitTitle": "BlindScore Small Works Blind Jury Workbook — $29 Offline Art Show Scoring Kit",
+    "proKitDescription": "Run a fair blind jury for your next small art show. Four linked worksheets for weighted rubric, anonymized entry log, judge workload and shortlist tie-breaker. One-time $29.",
+    "guidesTitle": "Art Jury Scoring & Blind Review Guides | BlindScore",
+    "guidesDescription": "Practical guides for small art and craft shows: weighted jury rubrics, blind review workflow, judge workload planning, score normalization and tie-breaker rules."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run a blind jury",
+    "title": "From “we think these are the top ten” to a shortlist you can defend.",
+    "lead": "Most small shows choose well but document the process badly. BlindScore puts the rubric, anonymous entry codes, judge scores and tie-breaker rules in one workbook so the decision is transparent to jurors, artists and volunteers.",
+    "beforeTag": "Before BlindScore",
+    "beforeTitle": "Spirited debate, thin paper trail.",
+    "beforeLead": "Judges score on different scales, one panel is harsher than another, and the shortlist meeting turns into an argument about whose numbers are right.",
+    "beforeItems": [
+      "Criteria weighted differently in every judge's head.",
+      "Scores from lenient and harsh panels compared without normalization.",
+      "Ties settled by memory, seniority or the loudest voice in the room.",
+      "Entry names leaking into the review process and undermining blind judging."
+    ],
+    "afterTag": "With BlindScore",
+    "afterTitle": "One rubric, anonymous codes, auditable shortlist.",
+    "afterLead": "You open one workbook, lock the rubric and weights, assign anonymous entry codes and let the scores, workloads and tie-breaker rules do the explaining.",
+    "afterItems": [
+      "A weighted rubric that every juror scores on the same scale.",
+      "Anonymous entry codes and a batch log that keep names out of judging.",
+      "Normalized scores and a documented tie-breaker for the cutoff.",
+      "Workload and review-time plan so jurors are not burned out before the shortlist."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Small Works Blind Jury Workbook",
+        "description": "Four linked worksheets: Weighted Rubric, Anonymized Entry Log, Juror Workload Planner and Shortlist & Tie-Breaker.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Anonymous Entry Code List",
+        "description": "A clean code-to-entry mapping file with category labels and batch columns for blind review.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Juror Score Sheet",
+        "description": "A print-ready scoring sheet with the weighted criteria and space for comments.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Jury Process & Tie-Breaker Card",
+        "description": "A one-page rules card covering rubric weights, normalization, cutoff and tie-break order.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Small Works Blind Jury Workbook — built to be opened, understood and used for your next call for entries.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "A defensible shortlist from first score to final round.",
+    "sideLead": "No more comparing scores from different panels by eye. Set the rubric, assign anonymous codes, log scores and checks, and let the workbook show the shortlist and the tie-break logic.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: an anonymous entry-code CSV, a print-ready juror score sheet and a one-page process and tie-breaker card.",
+    "imageAlt": "Illustrated preview of the BlindScore Small Works Blind Jury Workbook with four worksheet tabs",
+    "tabs": [
+      {
+        "key": "rubric",
+        "label": "Weighted Rubric",
+        "sheetTitle": "Weighted_Rubric.xlsx · 2027 small works show",
+        "columns": [
+          "Criterion",
+          "Weight",
+          "Raw score",
+          "Weighted",
+          "Judge note"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Originality",
+            "30%",
+            "8.5",
+            "2.55",
+            "Strong personal voice"
+          ],
+          [
+            "Craft & finish",
+            "25%",
+            "8.0",
+            "2.00",
+            "Clean edges, careful framing"
+          ],
+          [
+            "Theme fit",
+            "20%",
+            "7.5",
+            "1.50",
+            "Connected but not literal"
+          ],
+          [
+            "Presentation",
+            "15%",
+            "7.0",
+            "1.05",
+            "Photo and statement clear"
+          ],
+          [
+            "Impact",
+            "10%",
+            "8.0",
+            "0.80",
+            "Memorable at the wall"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "100%",
+          "—",
+          "7.90",
+          "Shortlist above 7.60"
+        ],
+        "footer": "Weighted score is the sum of raw score × weight. Weights are locked before scoring begins.",
+        "pill": "7.90 weighted"
+      },
+      {
+        "key": "entries",
+        "label": "Anonymous Entry Log",
+        "sheetTitle": "Entry_Log.xlsx · 240 entries · 4 batches",
+        "columns": [
+          "Code",
+          "Category",
+          "Batch",
+          "Judge A",
+          "Judge B",
+          "Status"
+        ],
+        "numericCols": [
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "ART-001",
+            "Painting",
+            "B1",
+            "7.8",
+            "8.1",
+            "Scored"
+          ],
+          [
+            "ART-014",
+            "Sculpture",
+            "B1",
+            "8.4",
+            "8.0",
+            "Scored"
+          ],
+          [
+            "ART-027",
+            "Printmaking",
+            "B2",
+            "7.2",
+            "7.9",
+            "Scored"
+          ],
+          [
+            "ART-042",
+            "Textile",
+            "B2",
+            "8.6",
+            "8.5",
+            "Scored"
+          ]
+        ],
+        "highlight": [
+          "Average",
+          "—",
+          "—",
+          "8.05",
+          "8.13",
+          "All scored"
+        ],
+        "footer": "Entry names are stored on a separate locked tab and never shown on the scoring view.",
+        "pill": "240 anonymous entries"
+      },
+      {
+        "key": "workload",
+        "label": "Juror Workload",
+        "sheetTitle": "Juror_Workload.xlsx · 5 judges · 240 entries",
+        "columns": [
+          "Judge",
+          "Reviews",
+          "Minutes each",
+          "Review hrs",
+          "Buffer hrs"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Judge A",
+            "96",
+            "7",
+            "11.2",
+            "2.24"
+          ],
+          [
+            "Judge B",
+            "96",
+            "7",
+            "11.2",
+            "2.24"
+          ],
+          [
+            "Judge C",
+            "96",
+            "7",
+            "11.2",
+            "2.24"
+          ],
+          [
+            "Judge D",
+            "96",
+            "7",
+            "11.2",
+            "2.24"
+          ],
+          [
+            "Judge E",
+            "96",
+            "7",
+            "11.2",
+            "2.24"
+          ]
+        ],
+        "highlight": [
+          "Panel total",
+          "480 reviews",
+          "—",
+          "56.0",
+          "11.2"
+        ],
+        "footer": "Each entry is scored by two judges; calibration time and a 15% buffer are added before the schedule is published.",
+        "pill": "67.2 planned hrs"
+      },
+      {
+        "key": "shortlist",
+        "label": "Shortlist & Tie-Breaker",
+        "sheetTitle": "Shortlist.xlsx · Cutoff 7.60 · 3 slots",
+        "columns": [
+          "Rank",
+          "Entry code",
+          "Normalized",
+          "Second score",
+          "Blended",
+          "Decision"
+        ],
+        "numericCols": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "1",
+            "ART-042",
+            "8.71",
+            "8.40",
+            "8.62",
+            "Shortlist"
+          ],
+          [
+            "2",
+            "ART-014",
+            "8.45",
+            "8.10",
+            "8.35",
+            "Shortlist"
+          ],
+          [
+            "3",
+            "ART-061",
+            "7.86",
+            "7.90",
+            "7.87",
+            "Shortlist"
+          ],
+          [
+            "4",
+            "ART-027",
+            "7.86",
+            "7.90",
+            "7.87",
+            "Tie-break"
+          ]
+        ],
+        "highlight": [
+          "Cutoff",
+          "7.60",
+          "3 slots",
+          "—",
+          "—",
+          "Second score decides"
+        ],
+        "footer": "Ties at the cutoff are resolved by the published second criterion, then by the lowest judge variance.",
+        "pill": "Playoff at rank 3–4"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The entry-code list is a plain .csv and the score sheet and process card are PDFs. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $29. There are no monthly fees, per-entry charges or hidden renewals. The free web calculators stay free, and your workbook files are yours to keep and use offline for each show."
+    },
+    {
+      "q": "Does the workbook keep artist names truly anonymous?",
+      "a": "The scoring view uses anonymous entry codes, and the code-to-entry mapping sits on a separate restricted tab or CSV that judges do not receive. True anonymity also depends on your process: check file names, metadata, upload order and any exports you send to judges. No spreadsheet can guarantee anonymity if the mapping file is shared with the panel."
+    },
+    {
+      "q": "Can it handle different judge counts, categories and entry volumes?",
+      "a": "Yes. The workbook is built for small shows and can handle a single panel or several categories, one or two judges per entry, and typical entry counts of a few dozen to several hundred. If your show grows, copy the entry rows or add sheets for additional categories while keeping the same rubric and tie-break rules."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set up weights, anonymized codes or the shortlist tab, email support and we will help you get the workbook running. A one-page process and tie-breaker card is included."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A jury process artists can trust.",
+    "lead": "Start with the free calculators. When you are ready to run the next call for entries from one clear workbook, the kit is $29 once — and it is yours to keep.",
+    "cardEyebrow": "BlindScore Small Works Blind Jury Workbook",
+    "cardTitle": "Rubric, anonymous codes, workload and shortlist in one place.",
+    "cardLead": "A complete offline jury system for small art and craft shows: weighted scoring, anonymized entry tracking, judge workload planning and a tie-breaker you can explain.",
+    "note": "No subscription. No per-entry fees. Works offline.",
+    "features": [
+      "4-tab Small Works Blind Jury Workbook (.xlsx)",
+      "Anonymous entry code list (.csv) with category and batch columns",
+      "Weighted rubric with editable criteria, weights and cutoff",
+      "Anonymized entry log with two-judge scores and status",
+      "Juror workload planner plus print-ready score sheet and process card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Jury Workbook — $29",
+    "guarantee": "14-day money-back guarantee. If the workbook does not fit your show, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Blind Jury Workbook",
+    "heroEyebrow": "BlindScore Small Works Blind Jury Workbook",
+    "heroTitle": "Run a blind jury that can show its work.",
+    "heroLead": "Stop juggling score sheets, mismatched judge scales and last-minute tie debates. Get one offline workbook that keeps the rubric, anonymous entry codes, judge workload, normalized scores and shortlist decisions in sync — built for small juried art shows and craft exhibitions.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-entry charges. 14-day money-back guarantee.",
+    "cta": "Get the Jury Workbook — $29",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a weighted rubric, an anonymized entry log, a juror workload planner and a shortlist with tie-breaker logic.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from call for entries to a defensible shortlist.",
+    "stepsLead": "Set the rubric and code scheme once, then run the review and shortlist meeting from the same workbook.",
+    "steps": [
+      {
+        "title": "Lock the rubric and entry codes",
+        "description": "Set criteria, weights and the cutoff before scoring begins. Assign anonymous entry codes in batches and keep the code-to-artist mapping on a separate restricted file."
+      },
+      {
+        "title": "Plan the jury workload",
+        "description": "Enter entries, judges, minutes per entry, double-blind review and calibration time. Check available judge hours before recruiting and publishing the schedule."
+      },
+      {
+        "title": "Normalize, break ties and publish the shortlist",
+        "description": "Log raw scores, normalize for judge severity, apply the pre-published tie-break rule at the cutoff and keep the shortlist decision with the scores for your audit file."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $29 workbook.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them for each show.",
+    "compareEyebrow": "Free tools vs Jury Workbook",
+    "compareTitle": "Free tools check one decision. The workbook runs the jury.",
+    "compareLead": "The free web calculators stay free. The workbook is for organizers who want one repeatable offline system for rubric scoring, anonymous entries, judge workload and the shortlist.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Jury Workbook · $29"
+    ],
+    "compareRows": [
+      [
+        "Rubric scoring",
+        "Weighted rubric calculator for one entry",
+        "Weighted Rubric tab with locked criteria, weights and score log"
+      ],
+      [
+        "Anonymous entries",
+        "Entry-code planner for one scheme",
+        "Anonymized entry log with code, category, batch and scores"
+      ],
+      [
+        "Judge workload",
+        "Workload calculator for one schedule",
+        "Juror Workload Planner with hours, sessions and feasibility"
+      ],
+      [
+        "Normalization",
+        "Normalization and tie-break checker",
+        "Shortlist tab with normalized scores, blended tie-break and decision"
+      ],
+      [
+        "Juror materials",
+        "Copyable summary text",
+        "Print-ready score sheet and process card (PDFs)"
+      ],
+      [
+        "Audit trail",
+        "Not included",
+        "Entry log, score records, shortlist and tie-break decisions in one file"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$29 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Workbook questions",
+    "faqTitle": "A few things organizers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The main workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The entry-code list is a plain .csv, and the score sheet and process card are PDFs. No macros, add-ins or paid software are required."
+      },
+      {
+        "q": "How does the workbook protect anonymity?",
+        "a": "The scoring tab shows anonymous entry codes only, and the mapping to artist names sits on a separate restricted tab or CSV. Your process matters as much as the file: check file names, image metadata, upload order and any exports sent to judges, and keep the mapping away from the panel."
+      },
+      {
+        "q": "Can we use a different rubric or number of criteria?",
+        "a": "Yes. The workbook ships with five common criteria and editable weights, and you can rename, remove or add rows before the first entry is scored. Keep the rubric and weights locked once judging starts so every entry is measured on the same basis."
+      },
+      {
+        "q": "Does it support multiple categories or panels?",
+        "a": "Yes. Add a category column or separate entry blocks for each medium, and use category codes only when the published rules route entries by medium. If you use multiple panels, normalize within each judge's own set of scores and record which panel scored each entry."
+      },
+      {
+        "q": "How is the workbook different from the free calculators?",
+        "a": "The free tools answer one question at a time. The workbook keeps the weighted rubric, anonymous entry log, judge workload, normalized scores, tie-break decisions and print-ready juror materials in one linked offline file, so the next show starts from a proven structure."
+      }
+    ],
+    "buyTitle": "Get the BlindScore Small Works Blind Jury Workbook",
+    "buyLead": "Everything you need to run a transparent blind jury for your next small show — without a monthly subscription or a shoebox of mismatched score sheets.",
+    "buyBullets": [
+      "4-tab rubric, entry log, workload and shortlist workbook (.xlsx)",
+      "Anonymous entry-code list (.csv) and two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "weighted-rubric-calculator",
+      "name": "Weighted Jury Rubric & Score Calculator",
+      "navLabel": "Rubric Calculator",
+      "navHint": "Criteria, weights and cutoff",
+      "cardTitle": "Weighted Jury Rubric & Score Calculator",
+      "cardDescription": "Score an entry across five weighted criteria, compare with the cutoff and see which criterion helped or hurt.",
+      "cardCta": "Score an entry",
+      "icon": "scale",
+      "seoTitle": "Weighted Jury Rubric & Score Calculator (Free) | BlindScore",
+      "seoDescription": "Free weighted jury rubric calculator for art shows: enter originality, craft, theme, presentation and impact scores with custom weights, and see the weighted score, cutoff gap and shortlist decision.",
+      "eyebrow": "Free jury tool",
+      "heroTitle": "Weighted Jury Rubric & Score Calculator",
+      "heroLead": "Turn five criteria and a cutoff into a transparent weighted score.",
+      "metaPills": [
+        "No sign-up",
+        "Weighted criteria",
+        "Works on mobile"
+      ],
+      "intro": "A rubric makes judging more consistent only when the weights are visible and applied the same way to every entry. This calculator takes raw scores for five common art-show criteria, normalizes custom weights, and shows the weighted score, the gap to your cutoff and the criterion doing the most work.",
+      "formulaTitle": "The weighted rubric formula",
+      "formulaLead": "Each raw score is multiplied by its criterion weight, then the weighted scores are added. Weights are normalized if they do not sum to 100.",
+      "formulas": [
+        {
+          "label": "Normalized weight",
+          "code": "Criterion weight ÷ Total weight × 100",
+          "note": "Lets you use point weights such as 3/3/2/1/1 or percentages."
+        },
+        {
+          "label": "Weighted criterion score",
+          "code": "Raw score × (Normalized weight ÷ 100)",
+          "note": "A 10-point raw score with a 30% weight contributes up to 3 points."
+        },
+        {
+          "label": "Weighted total",
+          "code": "Sum of weighted criterion scores",
+          "note": "The result is on the same 0–10 scale as the raw scores."
+        },
+        {
+          "label": "Cutoff gap",
+          "code": "Weighted total − Cutoff score",
+          "note": "Positive means the entry is above the shortlist line; zero or below needs review."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Originality",
+            "8.5 × 30%",
+            "2.55"
+          ],
+          [
+            "Craft & finish",
+            "8.0 × 25%",
+            "2.00"
+          ],
+          [
+            "Theme fit",
+            "7.5 × 20%",
+            "1.50"
+          ],
+          [
+            "Presentation",
+            "7.0 × 15%",
+            "1.05"
+          ],
+          [
+            "Impact",
+            "8.0 × 10%",
+            "0.80"
+          ],
+          [
+            "Weighted total",
+            "Sum",
+            "7.90"
+          ],
+          [
+            "Cutoff",
+            "Shortlist threshold",
+            "7.60"
+          ],
+          [
+            "Cutoff gap",
+            "7.90 − 7.60",
+            "+0.30"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a rubric a small show can defend",
+      "steps": [
+        "Choose criteria that match what the show says it values, and keep the list to five or fewer so judges can apply it consistently.",
+        "Agree the weights before the first entry is scored, and write them on the score sheet and in the jury guidelines.",
+        "Give judges a short rubric anchor for each score band, such as what a 9 versus a 7 looks like for craft.",
+        "Run a calibration round on two or three sample entries and discuss differences before scoring the real entries.",
+        "Lock the cutoff and tie-break rule before seeing the results; changing them after scores are in undermines trust."
+      ],
+      "notes": [
+        {
+          "heading": "Why normalization matters",
+          "body": "One judge may score generously across the board while another is strict. If you compare raw totals directly, the generous judge's entries rise and the strict judge's entries sink. Normalizing each judge's scores by their own mean and standard deviation, then rescaling to the panel's scale, separates the entry's relative quality from the judge's scoring style. It does not replace discussion, but it makes the starting numbers fairer."
+        },
+        {
+          "heading": "What the weights do and do not do",
+          "body": "Weights express priorities, not objective truth. A 30% originality weight means originality matters more than theme fit, and the final ranking will follow that choice. The rubric cannot tell you whether 30% is the right weight for your show; the organizing committee must decide and document that before judging. Once chosen, applying the same weights to every entry is what makes the process fair."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should weights sum to 100%?",
+          "a": "It is easier to explain when they do, but it is not required. The calculator normalizes the weights you enter, so a 3/3/2/1/1 point system produces the same result as 30/30/20/10/10 percent. Just keep the system consistent across every entry and round."
+        },
+        {
+          "q": "How do I choose a cutoff score for the shortlist?",
+          "a": "Start from the number of slots and the pool quality. Score a sample and look at the distribution, then set a provisional cutoff and confirm it with the panel before final scoring. If a tie at the cutoff is likely, write the tie-break rule before you see the scores."
+        },
+        {
+          "q": "Is weighting subjective?",
+          "a": "Yes, the choice of criteria and weights is subjective. The value of a rubric is that the subjectivity is explicit, agreed in advance and applied consistently. Write down why each weight was chosen so the committee can defend the process to artists and volunteers."
+        }
+      ],
+      "calc": {
+        "title": "Weighted Jury Rubric & Score Calculator",
+        "subtitle": "Five criteria, custom weights and a cutoff decision.",
+        "kicker": "Weighted score",
+        "note": "Weights are normalized, so they can be percentages or point values. The cutoff is a 0–10 score.",
+        "presets": [
+          {
+            "key": "craft-show",
+            "label": "Craft exhibition",
+            "values": {
+              "originalityScore": 8.5,
+              "craftScore": 8,
+              "themeScore": 7.5,
+              "presentationScore": 7,
+              "impactScore": 8,
+              "weightOriginality": 30,
+              "weightCraft": 25,
+              "weightTheme": 20,
+              "weightPresentation": 15,
+              "weightImpact": 10,
+              "cutoffScore": 7.6
+            }
+          },
+          {
+            "key": "painting-prize",
+            "label": "Painting prize",
+            "values": {
+              "originalityScore": 8,
+              "craftScore": 8.5,
+              "themeScore": 7,
+              "presentationScore": 8,
+              "impactScore": 8.5,
+              "weightOriginality": 25,
+              "weightCraft": 25,
+              "weightTheme": 15,
+              "weightPresentation": 15,
+              "weightImpact": 20,
+              "cutoffScore": 7.8
+            }
+          },
+          {
+            "key": "sculpture-fellowship",
+            "label": "Sculpture fellowship",
+            "values": {
+              "originalityScore": 8.8,
+              "craftScore": 9,
+              "themeScore": 8,
+              "presentationScore": 7.5,
+              "impactScore": 8.5,
+              "weightOriginality": 30,
+              "weightCraft": 30,
+              "weightTheme": 15,
+              "weightPresentation": 10,
+              "weightImpact": 15,
+              "cutoffScore": 8.2
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "originalityScore",
+            "label": "Originality",
+            "type": "number",
+            "default": 8.5,
+            "min": 0,
+            "max": 10,
+            "step": 0.5
+          },
+          {
+            "key": "craftScore",
+            "label": "Craft & finish",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 10,
+            "step": 0.5
+          },
+          {
+            "key": "themeScore",
+            "label": "Theme fit",
+            "type": "number",
+            "default": 7.5,
+            "min": 0,
+            "max": 10,
+            "step": 0.5
+          },
+          {
+            "key": "presentationScore",
+            "label": "Presentation",
+            "type": "number",
+            "default": 7,
+            "min": 0,
+            "max": 10,
+            "step": 0.5
+          },
+          {
+            "key": "impactScore",
+            "label": "Impact",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 10,
+            "step": 0.5
+          },
+          {
+            "key": "weightOriginality",
+            "label": "Originality weight",
+            "type": "range",
+            "default": 30,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "weightCraft",
+            "label": "Craft weight",
+            "type": "range",
+            "default": 25,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "weightTheme",
+            "label": "Theme weight",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "weightPresentation",
+            "label": "Presentation weight",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "weightImpact",
+            "label": "Impact weight",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "cutoffScore",
+            "label": "Shortlist cutoff",
+            "type": "number",
+            "default": 7.6,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          }
+        ],
+        "compute": "var scores={Originality:Number(v.originalityScore),Craft:Number(v.craftScore),Theme:Number(v.themeScore),Presentation:Number(v.presentationScore),Impact:Number(v.impactScore)};var weights={Originality:Math.max(0,Number(v.weightOriginality)),Craft:Math.max(0,Number(v.weightCraft)),Theme:Math.max(0,Number(v.weightTheme)),Presentation:Math.max(0,Number(v.weightPresentation)),Impact:Math.max(0,Number(v.weightImpact))};var totalW=weights.Originality+weights.Craft+weights.Theme+weights.Presentation+weights.Impact;var weighted={};var sum=0;Object.keys(scores).forEach(function(k){var norm=totalW>0?weights[k]/totalW:0;weighted[k]=scores[k]*norm;sum+=weighted[k];});var cutoff=Math.max(0,Number(v.cutoffScore));var gap=sum-cutoff;var bestKey=Object.keys(weighted).reduce(function(a,b){return weighted[a]>=weighted[b]?a:b;});var worstKey=Object.keys(weighted).reduce(function(a,b){return weighted[a]<=weighted[b]?a:b;});var decision=gap>0.05?'Shortlist':(gap>=-0.05?'Borderline — discuss':'Hold');return {weightedScore:sum,percentage:sum*10,cutoffGap:gap,decision:decision,bestCriterion:bestKey,lowestCriterion:worstKey,totalWeight:totalW,weightedOriginality:weighted.Originality,weightedCraft:weighted.Craft,weightedTheme:weighted.Theme,weightedPresentation:weighted.Presentation,weightedImpact:weighted.Impact,cutoffScore:cutoff};",
+        "results": [
+          {
+            "key": "weightedScore",
+            "label": "Weighted score",
+            "format": "number",
+            "digits": 2,
+            "sub": "On the same 0–10 scale as raw scores"
+          },
+          {
+            "key": "percentage",
+            "label": "Score percentage",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Weighted score on a 0–100 scale"
+          },
+          {
+            "key": "cutoffGap",
+            "label": "Cutoff gap",
+            "format": "number",
+            "digits": 2,
+            "sub": "Positive means above the shortlist cutoff"
+          },
+          {
+            "key": "decision",
+            "label": "Decision",
+            "format": "text",
+            "sub": "Based on the cutoff and a 0.05 discussion band"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "weightedOriginality",
+            "label": "Originality contribution",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "weightedCraft",
+            "label": "Craft contribution",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "weightedTheme",
+            "label": "Theme contribution",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "weightedPresentation",
+            "label": "Presentation contribution",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "weightedImpact",
+            "label": "Impact contribution",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "totalWeight",
+            "label": "Total weight entered",
+            "format": "number",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.totalWeight === 0",
+            "level": "warn",
+            "text": "All weights are zero. Add at least one criterion weight so the weighted score can be calculated."
+          },
+          {
+            "when": "m.cutoffGap < 0 && m.cutoffGap >= -0.5",
+            "level": "info",
+            "text": "The entry is just below the cutoff. Compare its strongest criterion and comments with entries just above the line before deciding."
+          },
+          {
+            "when": "m.weightedScore > 0 && (Math.max(v.weightOriginality, v.weightCraft, v.weightTheme, v.weightPresentation, v.weightImpact) - Math.min(v.weightOriginality, v.weightCraft, v.weightTheme, v.weightPresentation, v.weightImpact)) > 40",
+            "level": "info",
+            "text": "Weights vary widely between criteria. That is fine if it reflects the show's priorities, but make sure the weighting is written down and applied to every entry."
+          },
+          {
+            "when": "m.decision === 'Shortlist'",
+            "level": "ok",
+            "text": "The entry clears the cutoff. Keep the raw criterion scores and comments for the shortlist review in case a tie-break is needed."
+          }
+        ],
+        "copy": {
+          "title": "BLINDSCORE — WEIGHTED RUBRIC SCORE",
+          "lines": [
+            "Scores: originality {originalityScore}, craft {craftScore}, theme {themeScore}, presentation {presentationScore}, impact {impactScore}",
+            "Weights: originality {weightOriginality}%, craft {weightCraft}%, theme {weightTheme}%, presentation {weightPresentation}%, impact {weightImpact}%",
+            "Weighted score: {weightedScore}/10 ({percentage}%)",
+            "Cutoff: {cutoffScore} · gap: {cutoffGap}",
+            "Decision: {decision}"
+          ],
+          "footer": "Weighted rubric summary for jury records. Keep criterion notes with the score for any tie-break discussion."
+        }
+      }
+    },
+    {
+      "slug": "judge-workload-planner",
+      "name": "Juror Workload & Review Time Planner",
+      "navLabel": "Juror Workload Planner",
+      "navHint": "Review hours, sessions and staffing",
+      "cardTitle": "Juror Workload & Review Time Planner",
+      "cardDescription": "Estimate review hours, sessions, judges needed and schedule pressure before you open the call for entries.",
+      "cardCta": "Plan the jury",
+      "icon": "clock",
+      "seoTitle": "Juror Workload & Review Time Planner (Free) | BlindScore",
+      "seoDescription": "Free juror workload calculator for art shows: enter entries, judges, minutes per entry and review days to see total reviews, judge hours, sessions and whether the schedule is feasible.",
+      "eyebrow": "Free jury-planning tool",
+      "heroTitle": "Juror Workload & Review Time Planner",
+      "heroLead": "See how many review hours your jury needs before the schedule becomes unrealistic.",
+      "metaPills": [
+        "No sign-up",
+        "Hours + sessions",
+        "Works on mobile"
+      ],
+      "intro": "A jury schedule that looks reasonable on the invitation can become a marathon once entries multiply. This planner converts entry count, judge count, minutes per entry, double-blind review and calibration time into total judge hours, sessions and a feasibility check against the review window.",
+      "formulaTitle": "The juror workload formula",
+      "formulaLead": "Total reviews depend on whether each entry is seen by one judge or two. Review time depends on minutes per entry and a planning buffer.",
+      "formulas": [
+        {
+          "label": "Total reviews",
+          "code": "Entries × Judges per entry",
+          "note": "Double-blind review usually means two independent judges per entry."
+        },
+        {
+          "label": "Review minutes",
+          "code": "Total reviews × Minutes per entry",
+          "note": "Add time for comments and scoring, not just looking at the image."
+        },
+        {
+          "label": "Planned minutes",
+          "code": "Review minutes × (1 + Buffer %) + Judges × Calibration minutes",
+          "note": "The buffer absorbs interruptions, difficult entries and session overruns."
+        },
+        {
+          "label": "Available minutes",
+          "code": "Judges × Review days × Hours per day × 60",
+          "note": "The schedule is feasible when available minutes meet or exceed planned minutes."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Entries",
+            "240",
+            "240"
+          ],
+          [
+            "Judges per entry",
+            "Double-blind · 2",
+            "2"
+          ],
+          [
+            "Total reviews",
+            "240 × 2",
+            "480"
+          ],
+          [
+            "Minutes per review",
+            "7 minutes",
+            "7"
+          ],
+          [
+            "Review minutes",
+            "480 × 7",
+            "3,360 minutes"
+          ],
+          [
+            "Buffer (15%)",
+            "3,360 × 15%",
+            "504 minutes"
+          ],
+          [
+            "Calibration",
+            "5 judges × 60 minutes",
+            "300 minutes"
+          ],
+          [
+            "Planned minutes",
+            "3,360 + 504 + 300",
+            "4,164 minutes (69.4 h)"
+          ],
+          [
+            "Available minutes",
+            "5 judges × 4 days × 4 hours × 60",
+            "4,800 minutes (80 h)"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a jury that finishes on time",
+      "steps": [
+        "Estimate entries from last year's call and add a realistic growth margin rather than planning for the minimum.",
+        "Decide whether review is single-blind or double-blind; double-blind roughly doubles the review count.",
+        "Time a judge scoring three real entries, including reading the statement and writing comments, then use that average.",
+        "Add calibration time and a buffer of at least 15% for session overruns and technical issues.",
+        "Check available judge-hours against planned minutes before recruiting; if the numbers do not fit, add judges, extend the window or reduce entries per judge."
+      ],
+      "notes": [
+        {
+          "heading": "What counts as a review minute",
+          "body": "Judges do not only look at an image. They read the statement, compare the work with the rubric, write a short comment and enter scores. A seven-minute average across a session is realistic for small works shows; a detail-heavy or video-based category can take longer. Time a few real entries before setting the plan."
+        },
+        {
+          "heading": "The hidden cost of calibration",
+          "body": "Calibration is the session where judges score a few sample entries and discuss their reasoning. It is not overhead; it is what makes the rubric consistent. Without it, judges may interpret craft or originality differently and the normalization step has to work harder. Schedule calibration as a separate block and count it in every judge's hours."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many entries can one juror review in an hour?",
+          "a": "At about seven minutes per entry, a judge can complete roughly eight to nine reviews in an hour, before interruptions. A more complex category with larger statements or video can drop that to four or five. Measure with real entries and include a buffer."
+        },
+        {
+          "q": "Is double-blind review worth the extra workload?",
+          "a": "It reduces the effect of a single judge's harshness or bias and gives two scores per entry for a tie-breaker or variance check. The cost is roughly double the review count. For a small show with limited judge hours, a well-calibrated single review plus a second review only for entries near the cutoff is a practical compromise."
+        },
+        {
+          "q": "What if the workload does not fit the schedule?",
+          "a": "Add judges, extend the review window, reduce the number of entries a judge sees by splitting categories, or switch from double-blind to single review with a second round near the cutoff. Deciding this before the call closes is much easier than asking judges to absorb extra sessions later."
+        }
+      ],
+      "calc": {
+        "title": "Juror Workload & Review Time Planner",
+        "subtitle": "Entries, judges, minutes and review days into a realistic plan.",
+        "kicker": "Judge hours",
+        "note": "The feasibility check compares planned minutes (including buffer and calibration) with the hours your panel has available.",
+        "presets": [
+          {
+            "key": "small-craft-show",
+            "label": "Small craft show",
+            "values": {
+              "entries": 120,
+              "judges": 4,
+              "minutesPerEntry": 7,
+              "reviewDays": 4,
+              "hoursPerDay": 3,
+              "sessionMinutes": 90,
+              "calibrationMinutes": 60,
+              "doubleBlind": true,
+              "bufferPct": 15
+            }
+          },
+          {
+            "key": "regional-open",
+            "label": "Regional open call",
+            "values": {
+              "entries": 240,
+              "judges": 5,
+              "minutesPerEntry": 7,
+              "reviewDays": 4,
+              "hoursPerDay": 4,
+              "sessionMinutes": 90,
+              "calibrationMinutes": 60,
+              "doubleBlind": true,
+              "bufferPct": 15
+            }
+          },
+          {
+            "key": "fellowship-round",
+            "label": "Fellowship first round",
+            "values": {
+              "entries": 400,
+              "judges": 6,
+              "minutesPerEntry": 6,
+              "reviewDays": 3,
+              "hoursPerDay": 4,
+              "sessionMinutes": 90,
+              "calibrationMinutes": 90,
+              "doubleBlind": false,
+              "bufferPct": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "entries",
+            "label": "Entries",
+            "type": "number",
+            "default": 120,
+            "min": 1,
+            "max": 5000,
+            "step": 10
+          },
+          {
+            "key": "judges",
+            "label": "Judges",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "key": "minutesPerEntry",
+            "label": "Minutes per entry",
+            "type": "range",
+            "default": 7,
+            "min": 1,
+            "max": 20,
+            "step": 1,
+            "unit": "min"
+          },
+          {
+            "key": "reviewDays",
+            "label": "Review days",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 30,
+            "step": 1,
+            "unit": "d"
+          },
+          {
+            "key": "hoursPerDay",
+            "label": "Review hours per day",
+            "type": "number",
+            "default": 3,
+            "min": 0.5,
+            "max": 10,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "sessionMinutes",
+            "label": "Session length",
+            "type": "number",
+            "default": 90,
+            "min": 20,
+            "max": 240,
+            "step": 10,
+            "unit": "min"
+          },
+          {
+            "key": "calibrationMinutes",
+            "label": "Calibration per judge",
+            "type": "number",
+            "default": 60,
+            "min": 0,
+            "max": 240,
+            "step": 15,
+            "unit": "min"
+          },
+          {
+            "key": "doubleBlind",
+            "label": "Two judges per entry",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Double-blind review roughly doubles the review count."
+          },
+          {
+            "key": "bufferPct",
+            "label": "Planning buffer",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 40,
+            "step": 5,
+            "unit": "%"
+          }
+        ],
+        "compute": "var entries=Math.max(1,Math.round(Number(v.entries))),judges=Math.max(1,Math.round(Number(v.judges)));var perEntry=v.doubleBlind?2:1;var totalReviews=entries*perEntry;var minutes=Math.max(1,Number(v.minutesPerEntry));var reviewMinutes=totalReviews*minutes;var buffer=Math.max(0,Number(v.bufferPct))/100;var calibration=Math.max(0,Number(v.calibrationMinutes));var bufferMinutes=reviewMinutes*buffer;var calibrationTotal=judges*calibration;var plannedMinutes=reviewMinutes+bufferMinutes+calibrationTotal;var days=Math.max(1,Number(v.reviewDays)),hoursPerDay=Math.max(0.5,Number(v.hoursPerDay));var availableMinutes=judges*days*hoursPerDay*60;var judgeHours=reviewMinutes/60/judges;var sessionMinutes=Math.max(20,Number(v.sessionMinutes));var reviewsPerSession=Math.max(1,Math.floor(sessionMinutes/minutes));var sessionsNeeded=Math.ceil(totalReviews/reviewsPerSession);var utilization=availableMinutes>0?plannedMinutes/availableMinutes*100:0;var shortfallHours=Math.max(0,plannedMinutes-availableMinutes)/60;var judgesNeeded=Math.max(1,Math.ceil(plannedMinutes/(days*hoursPerDay*60+calibration)));return {judgeHours:judgeHours,sessionsNeeded:sessionsNeeded,utilizationPct:utilization,shortfallHours:shortfallHours,totalReviews:totalReviews,reviewMinutes:reviewMinutes,bufferMinutes:bufferMinutes,calibrationTotal:calibrationTotal,plannedMinutes:plannedMinutes,availableMinutes:availableMinutes,judgesNeeded:judgesNeeded,totalPlannedHours:plannedMinutes/60};",
+        "results": [
+          {
+            "key": "judgeHours",
+            "label": "Review hours per judge",
+            "format": "number",
+            "digits": 1,
+            "sub": "Before calibration and buffer"
+          },
+          {
+            "key": "sessionsNeeded",
+            "label": "Sessions needed",
+            "format": "integer",
+            "sub": "At the chosen session length"
+          },
+          {
+            "key": "utilizationPct",
+            "label": "Schedule utilization",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Planned minutes as a share of available minutes"
+          },
+          {
+            "key": "shortfallHours",
+            "label": "Judge-hours shortfall",
+            "format": "number",
+            "digits": 1,
+            "sub": "Extra judge-hours needed, if any"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "totalReviews",
+            "label": "Total reviews",
+            "format": "integer"
+          },
+          {
+            "key": "reviewMinutes",
+            "label": "Review minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "bufferMinutes",
+            "label": "Buffer minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "calibrationTotal",
+            "label": "Calibration minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "plannedMinutes",
+            "label": "Planned minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "availableMinutes",
+            "label": "Available minutes",
+            "format": "number",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.utilizationPct > 90",
+            "level": "warn",
+            "text": "The plan uses more than 90% of available judge time. One sick juror or a long session will break the schedule; add a judge or extend the review window."
+          },
+          {
+            "when": "m.shortfallHours > 0",
+            "level": "warn",
+            "text": "Available judge-hours fall short of the plan. Recruit more judges, extend review days or reduce the review load before the call closes."
+          },
+          {
+            "when": "v.minutesPerEntry < 5",
+            "level": "info",
+            "text": "Fewer than five minutes per entry is tight once comments and rubric checks are included. Time a real session before committing to this average."
+          },
+          {
+            "when": "v.doubleBlind",
+            "level": "info",
+            "text": "Double-blind review doubles the review count and gives two scores per entry. The buffer and calibration are already included in the plan."
+          }
+        ],
+        "copy": {
+          "title": "BLINDSCORE — JUROR WORKLOAD PLAN",
+          "lines": [
+            "Entries: {entries} · two judges per entry: {doubleBlind} · judges: {judges}",
+            "Minutes per entry: {minutesPerEntry} · review days: {reviewDays} × {hoursPerDay} h",
+            "Total reviews: {totalReviews} · review minutes: {reviewMinutes}",
+            "Buffer: {bufferPct}% · calibration: {calibrationMinutes} min per judge",
+            "Planned hours: {totalPlannedHours} · available minutes: {availableMinutes}",
+            "Judge hours each: {judgeHours} · sessions needed: {sessionsNeeded}",
+            "Utilization: {utilizationPct}% · shortfall hours: {shortfallHours}"
+          ],
+          "footer": "Planning estimate. Confirm judge availability and category complexity before publishing the review schedule."
+        }
+      }
+    },
+    {
+      "slug": "tie-breaker-normalizer",
+      "name": "Jury Tie-Breaker & Mean-Normalization Checker",
+      "navLabel": "Normalization Checker",
+      "navHint": "Z-scores, ties and blended rank",
+      "cardTitle": "Jury Tie-Breaker & Mean-Normalization Checker",
+      "cardDescription": "Normalize a raw score for judge severity, blend a second criterion and check whether a cutoff tie needs a tie-breaker.",
+      "cardCta": "Check a score",
+      "icon": "users",
+      "seoTitle": "Jury Tie-Breaker & Mean-Normalization Checker (Free) | BlindScore",
+      "seoDescription": "Free jury score normalization calculator: convert a raw score using judge mean and standard deviation, blend a second criterion and check for a tie at the shortlist cutoff.",
+      "eyebrow": "Free shortlist tool",
+      "heroTitle": "Jury Tie-Breaker & Mean-Normalization Checker",
+      "heroLead": "Put a raw score on the panel scale, blend a tie-break criterion and see whether the cutoff is still tied.",
+      "metaPills": [
+        "No sign-up",
+        "Z-score + blend",
+        "Works on mobile"
+      ],
+      "intro": "Different judges use the scale differently. This checker converts a raw score into a z-score using that judge's mean and standard deviation, rescales it to the panel distribution, optionally blends a published second criterion and compares the result with the cutoff and remaining slots.",
+      "formulaTitle": "The normalization and tie-break formula",
+      "formulaLead": "Normalization is a linear rescaling of the judge's scores. The tie-break blend is a transparent weighted average of the normalized score and the second criterion.",
+      "formulas": [
+        {
+          "label": "Z-score",
+          "code": "(Raw score − Judge mean) ÷ Judge standard deviation",
+          "note": "Shows how far the entry sits from the judge's average in standard deviations."
+        },
+        {
+          "label": "Normalized score",
+          "code": "Panel mean + Z-score × Panel standard deviation",
+          "note": "Puts the judge's score on the panel's scale without changing the ranking within that judge."
+        },
+        {
+          "label": "Blended score",
+          "code": "Normalized score × (1 − Tie-break weight %) + Second criterion × Tie-break weight %",
+          "note": "Used only when a published tie-break rule applies."
+        },
+        {
+          "label": "Blended gap",
+          "code": "Blended score − Cutoff score",
+          "note": "Positive is above the line; near zero means the tie-break or slot allocation still needs review."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Raw score",
+            "Entry ART-027",
+            "7.80"
+          ],
+          [
+            "Judge mean",
+            "Judge A average",
+            "7.20"
+          ],
+          [
+            "Judge standard deviation",
+            "Judge A spread",
+            "1.10"
+          ],
+          [
+            "Z-score",
+            "(7.80 − 7.20) ÷ 1.10",
+            "0.55"
+          ],
+          [
+            "Panel mean",
+            "All judges average",
+            "7.00"
+          ],
+          [
+            "Panel standard deviation",
+            "All judges spread",
+            "1.30"
+          ],
+          [
+            "Normalized score",
+            "7.00 + 0.55 × 1.30",
+            "7.71"
+          ],
+          [
+            "Second criterion",
+            "Craft score",
+            "8.00"
+          ],
+          [
+            "Blended (30% tie-break)",
+            "7.71 × 70% + 8.00 × 30%",
+            "7.80"
+          ],
+          [
+            "Cutoff",
+            "Shortlist line",
+            "7.60"
+          ],
+          [
+            "Blended gap",
+            "7.80 − 7.60",
+            "+0.20"
+          ]
+        ]
+      },
+      "howToTitle": "How to apply normalization and a tie-breaker fairly",
+      "steps": [
+        "Record every judge's raw scores before calculating anything; keep the raw file untouched for the audit trail.",
+        "Calculate each judge's mean and standard deviation, then normalize within that judge's set of entries.",
+        "Set the panel mean and standard deviation before seeing the shortlist, and use the same panel values for every judge.",
+        "Write the tie-break rule before the cutoff is known, including the second criterion and its weight.",
+        "Resolve remaining ties with the panel discussion or the next published criterion, and record the decision with both scores."
+      ],
+      "notes": [
+        {
+          "heading": "What z-score normalization does not fix",
+          "body": "Normalization adjusts for a judge who scores consistently high or low. It does not fix a judge who misunderstands the rubric, scores randomly or favors certain styles. Those problems need calibration, clear anchors and, where necessary, a review of the judge's scores. Treat normalization as a fairness adjustment, not a replacement for a well-run jury."
+        },
+        {
+          "heading": "How to use a second criterion without moving the goalposts",
+          "body": "A tie-break criterion should be part of the original rubric and chosen before scoring begins. If a tie occurs at the cutoff, apply the published rule to every tied entry and record the result. Choosing a new criterion after seeing the work or the names is the fastest way to lose the trust of artists and jurors."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is z-score normalization in jury scoring?",
+          "a": "It measures how far an entry's raw score is from the judge's average, in units of the judge's standard deviation, then rescales that value to the panel's average and spread. It reduces the effect of a lenient or harsh judge while preserving the order of entries within that judge's scores."
+        },
+        {
+          "q": "When should I use a tie-breaker?",
+          "a": "Use it when two or more entries have the same score at the cutoff or when the number of entries above the cutoff exceeds the number of slots. Apply the pre-published tie-break rule, such as the second criterion by weight or the lowest judge variance, and record the scores and decision."
+        },
+        {
+          "q": "Should normalization happen before or after the cutoff?",
+          "a": "Normalize raw scores to the panel scale before comparing entries with the cutoff. Set the cutoff on the normalized or blended scale, and keep the raw scores and z-scores in the audit file so the decision can be reconstructed later."
+        }
+      ],
+      "calc": {
+        "title": "Jury Tie-Breaker & Mean-Normalization Checker",
+        "subtitle": "Raw score, judge spread, panel scale, blended tie-break and cutoff.",
+        "kicker": "Normalized score",
+        "note": "Enter the judge's mean and standard deviation, the panel mean and standard deviation, and the second-criterion score used by your published tie-break rule.",
+        "presets": [
+          {
+            "key": "lenient-judge",
+            "label": "Lenient judge",
+            "values": {
+              "rawScore": 8.4,
+              "judgeMean": 8.1,
+              "judgeStdDev": 0.9,
+              "globalMean": 7.2,
+              "panelStdDev": 1.2,
+              "secondScore": 7.8,
+              "tieBreakWeight": 30,
+              "cutoffScore": 7.5,
+              "slotsRemaining": 2,
+              "entriesOnCutoff": 1
+            }
+          },
+          {
+            "key": "harsh-judge",
+            "label": "Harsh judge",
+            "values": {
+              "rawScore": 6.9,
+              "judgeMean": 6.4,
+              "judgeStdDev": 1.0,
+              "globalMean": 7.1,
+              "panelStdDev": 1.3,
+              "secondScore": 7.6,
+              "tieBreakWeight": 30,
+              "cutoffScore": 7.2,
+              "slotsRemaining": 2,
+              "entriesOnCutoff": 1
+            }
+          },
+          {
+            "key": "tie-at-cutoff",
+            "label": "Tie at the cutoff",
+            "values": {
+              "rawScore": 7.8,
+              "judgeMean": 7.2,
+              "judgeStdDev": 1.1,
+              "globalMean": 7.0,
+              "panelStdDev": 1.3,
+              "secondScore": 8.0,
+              "tieBreakWeight": 40,
+              "cutoffScore": 7.6,
+              "slotsRemaining": 1,
+              "entriesOnCutoff": 3
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "rawScore",
+            "label": "Raw judge score",
+            "type": "number",
+            "default": 8.4,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          },
+          {
+            "key": "judgeMean",
+            "label": "Judge mean",
+            "type": "number",
+            "default": 8.1,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          },
+          {
+            "key": "judgeStdDev",
+            "label": "Judge std. dev.",
+            "type": "number",
+            "default": 0.9,
+            "min": 0.1,
+            "max": 5,
+            "step": 0.1
+          },
+          {
+            "key": "globalMean",
+            "label": "Panel mean",
+            "type": "number",
+            "default": 7.2,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          },
+          {
+            "key": "panelStdDev",
+            "label": "Panel std. dev.",
+            "type": "number",
+            "default": 1.2,
+            "min": 0.1,
+            "max": 5,
+            "step": 0.1
+          },
+          {
+            "key": "secondScore",
+            "label": "Tie-break criterion score",
+            "type": "number",
+            "default": 7.8,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          },
+          {
+            "key": "tieBreakWeight",
+            "label": "Tie-break weight",
+            "type": "range",
+            "default": 30,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "cutoffScore",
+            "label": "Cutoff score",
+            "type": "number",
+            "default": 7.5,
+            "min": 0,
+            "max": 10,
+            "step": 0.1
+          },
+          {
+            "key": "slotsRemaining",
+            "label": "Slots remaining",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "entriesOnCutoff",
+            "label": "Entries tied at cutoff",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          }
+        ],
+        "compute": "var raw=Number(v.rawScore);var judgeMean=Number(v.judgeMean);var judgeSd=Math.max(0.01,Number(v.judgeStdDev));var z=(raw-judgeMean)/judgeSd;var panelMean=Number(v.globalMean);var panelSd=Math.max(0.01,Number(v.panelStdDev));var normalized=panelMean+z*panelSd;var weight=Math.min(100,Math.max(0,Number(v.tieBreakWeight)))/100;var second=Number(v.secondScore);var blended=normalized*(1-weight)+second*weight;var cutoff=Number(v.cutoffScore);var gap=blended-cutoff;var tied=Math.max(0,Math.round(Number(v.entriesOnCutoff)))>Math.max(0,Math.round(Number(v.slotsRemaining)));var outcome=tied?'Tie-break needed':(gap>=0?'Above cutoff':'Below cutoff');return {normalizedScore:normalized,zScore:z,blendedScore:blended,outcome:outcome,cutoffGap:gap,rawScore:raw,judgeMean:judgeMean,judgeStdDev:judgeSd,panelMean:panelMean,panelStdDev:panelSd,secondScore:second,entriesOnCutoff:Math.max(0,Math.round(Number(v.entriesOnCutoff))),slotsRemaining:Math.max(0,Math.round(Number(v.slotsRemaining)))};",
+        "results": [
+          {
+            "key": "normalizedScore",
+            "label": "Normalized score",
+            "format": "number",
+            "digits": 2,
+            "sub": "Raw score mapped to the panel scale"
+          },
+          {
+            "key": "zScore",
+            "label": "Z-score",
+            "format": "number",
+            "digits": 2,
+            "sub": "Standard deviations from the judge's mean"
+          },
+          {
+            "key": "blendedScore",
+            "label": "Blended score",
+            "format": "number",
+            "digits": 2,
+            "sub": "Normalized score plus the tie-break criterion"
+          },
+          {
+            "key": "outcome",
+            "label": "Shortlist outcome",
+            "format": "text",
+            "sub": "Based on the cutoff and remaining slots"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "normalizedScore",
+            "label": "Normalized score",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "zScore",
+            "label": "Z-score",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "blendedScore",
+            "label": "Blended score",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "cutoffGap",
+            "label": "Gap to cutoff",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "entriesOnCutoff",
+            "label": "Entries tied at cutoff",
+            "format": "integer"
+          },
+          {
+            "key": "slotsRemaining",
+            "label": "Slots remaining",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.judgeStdDev < 0.5",
+            "level": "warn",
+            "text": "The judge's standard deviation is below 0.5, meaning scores are tightly clustered. Check that the judge is using the full scale and that the rubric anchors are clear."
+          },
+          {
+            "when": "m.outcome === 'Tie-break needed'",
+            "level": "warn",
+            "text": "More entries are tied at the cutoff than there are slots. Apply the published tie-break rule to every tied entry and record the blended scores and the decision."
+          },
+          {
+            "when": "Math.abs(m.zScore) > 2",
+            "level": "info",
+            "text": "The raw score is more than two standard deviations from the judge's mean. Confirm the score was entered correctly and review the comment before finalizing."
+          },
+          {
+            "when": "v.tieBreakWeight === 0",
+            "level": "info",
+            "text": "The tie-break weight is zero, so the blended score equals the normalized score. Set a weight only if your published rules call for a second criterion."
+          }
+        ],
+        "copy": {
+          "title": "BLINDSCORE — NORMALIZATION & TIE-BREAK CHECK",
+          "lines": [
+            "Raw score: {rawScore} · judge mean: {judgeMean} · judge sd: {judgeStdDev}",
+            "Z-score: {zScore} · panel mean: {globalMean} · panel sd: {panelStdDev}",
+            "Normalized score: {normalizedScore}",
+            "Second criterion: {secondScore} · tie-break weight: {tieBreakWeight}% · blended: {blendedScore}",
+            "Cutoff: {cutoffScore} · gap: {cutoffGap}",
+            "Outcome: {outcome}"
+          ],
+          "footer": "Keep raw scores, judge statistics and the tie-break decision in the jury audit file."
+        }
+      }
+    },
+    {
+      "slug": "anonymous-id-generator",
+      "name": "Blind Entry Code Batch Generator",
+      "navLabel": "Entry Code Generator",
+      "navHint": "Anonymous codes and batches",
+      "cardTitle": "Blind Entry Code Batch Generator",
+      "cardDescription": "Plan anonymous entry codes, category labels, batches and label counts for a blind jury review.",
+      "cardCta": "Generate a code scheme",
+      "icon": "hash",
+      "seoTitle": "Blind Entry Code Batch Generator for Art Shows (Free) | BlindScore",
+      "seoDescription": "Free anonymous entry code planner for art shows: choose prefix, digits, separator, start number, category codes and batch size to plan blind review labels and batches.",
+      "eyebrow": "Free anonymity tool",
+      "heroTitle": "Blind Entry Code Batch Generator",
+      "heroLead": "Plan a clean anonymous code scheme and batch sizes before entries arrive.",
+      "metaPills": [
+        "No sign-up",
+        "Code scheme",
+        "Works on mobile"
+      ],
+      "intro": "Anonymous entry codes work best when the scheme is decided before the call opens. This generator plans the prefix, number width, separator and optional category code, then shows sample codes, category counts, batch sizes and collision risk so the organizer can print labels and sorting sheets in advance.",
+      "formulaTitle": "The entry-code planning formula",
+      "formulaLead": "Codes must be unique, sortable and free of names or identifying details. The scheme also has to fit the number of entries and batches.",
+      "formulas": [
+        {
+          "label": "Possible codes",
+          "code": "10 ^ Digit width × (Category count if category codes are used)",
+          "note": "A three-digit scheme has 1,000 number combinations before category codes."
+        },
+        {
+          "label": "Entries per category",
+          "code": "Ceiling(Entries ÷ Category count)",
+          "note": "Round up so every category is covered."
+        },
+        {
+          "label": "Batches",
+          "code": "Ceiling(Entries ÷ Batch size)",
+          "note": "Use batches to split scoring sessions and judge assignments."
+        },
+        {
+          "label": "Code collision share",
+          "code": "Entries ÷ Possible codes × 100",
+          "note": "Keep this well below 100%; a low share leaves room for withdrawals and re-entries."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Entries",
+            "180",
+            "180"
+          ],
+          [
+            "Prefix + separator",
+            "ART-",
+            "ART-"
+          ],
+          [
+            "Digit width",
+            "3 digits",
+            "ART-001"
+          ],
+          [
+            "Category codes",
+            "4 categories (A–D)",
+            "ART-001-A"
+          ],
+          [
+            "Possible codes",
+            "1,000 × 4",
+            "4,000"
+          ],
+          [
+            "Codes per category",
+            "Ceiling(180 ÷ 4)",
+            "45"
+          ],
+          [
+            "Batches (size 30)",
+            "Ceiling(180 ÷ 30)",
+            "6 batches"
+          ],
+          [
+            "Labels",
+            "180 × 2",
+            "360 labels"
+          ]
+        ]
+      },
+      "howToTitle": "How to run a blind entry code scheme",
+      "steps": [
+        "Choose a short prefix that does not reveal medium, category or geography, and use a consistent separator such as a hyphen.",
+        "Use enough digits to cover expected entries plus withdrawals and re-entries without changing the scheme mid-call.",
+        "Map entry codes to artists in a separate file that only the organizer can access, and keep it out of the scoring view.",
+        "Print labels in duplicate if you need one for the work and one for the score sheet, and record the batch for each label.",
+        "After scoring, return or destroy the mapping file according to your retention policy and local privacy rules."
+      ],
+      "notes": [
+        {
+          "heading": "Anonymity is a process, not just a code",
+          "body": "A code on a score sheet does not make a jury blind if the entry log still displays names, if the digital files are named after the artist, or if a judge can see the upload timestamp. Review every place an entry appears, including file names and folder structures, and keep the mapping file in a separate location that judges never access."
+        },
+        {
+          "heading": "Code schemes and sorting",
+          "body": "A zero-padded numeric code sorts cleanly in a spreadsheet, which makes it easier to reconcile scores and label batches. Adding a category code can help route entries to appropriate judges, but it also reveals a little information about the work. Use category codes only when the panel is split by medium and the published rules allow it."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a code reveal an artist's identity?",
+          "a": "A code itself should not include names, initials, studio names or sequential numbers that can be matched to a public entry list. The bigger leak risks are file names, metadata, upload order and the mapping file. Keep the mapping in a restricted location and check every exported file before sending it to judges."
+        },
+        {
+          "q": "How many digits should an entry code use?",
+          "a": "Use enough digits to cover expected entries plus withdrawals and re-entries. Three digits gives 1,000 combinations, which is plenty for a small show of 100–300 entries. Four digits adds room and costs nothing in readability, especially when codes are zero-padded."
+        },
+        {
+          "q": "Should I include category codes in the anonymous label?",
+          "a": "Only if the jury is split by medium and the show rules say so. A category code helps route entries to the right panel, but it reveals some information. If all judges review every entry, keep the code purely numeric and let the organizer sort by category in the mapping file."
+        }
+      ],
+      "calc": {
+        "title": "Blind Entry Code Batch Generator",
+        "subtitle": "Prefix, digits, category codes, batches and sample labels.",
+        "kicker": "Entry code plan",
+        "note": "The generator plans the scheme; it does not store or publish artist names. Keep the code-to-artist mapping in a separate restricted file.",
+        "presets": [
+          {
+            "key": "small-show-120",
+            "label": "Small show · 120 entries",
+            "values": {
+              "entryCount": 120,
+              "prefix": "ART",
+              "digits": "3",
+              "startNumber": 1,
+              "separator": "-",
+              "includeCategory": true,
+              "categoryCount": 4,
+              "batchSize": 30,
+              "labelsPerEntry": 2,
+              "randomize": false
+            }
+          },
+          {
+            "key": "regional-400",
+            "label": "Regional call · 400 entries",
+            "values": {
+              "entryCount": 400,
+              "prefix": "REG",
+              "digits": "4",
+              "startNumber": 1,
+              "separator": "-",
+              "includeCategory": true,
+              "categoryCount": 6,
+              "batchSize": 40,
+              "labelsPerEntry": 2,
+              "randomize": true
+            }
+          },
+          {
+            "key": "fellowship-60",
+            "label": "Fellowship · 60 entries",
+            "values": {
+              "entryCount": 60,
+              "prefix": "FEL",
+              "digits": "3",
+              "startNumber": 101,
+              "separator": "-",
+              "includeCategory": false,
+              "categoryCount": 1,
+              "batchSize": 20,
+              "labelsPerEntry": 2,
+              "randomize": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "entryCount",
+            "label": "Entries",
+            "type": "number",
+            "default": 120,
+            "min": 1,
+            "max": 5000,
+            "step": 10
+          },
+          {
+            "key": "prefix",
+            "label": "Code prefix",
+            "type": "select",
+            "default": "ART",
+            "options": [
+              {
+                "value": "ART",
+                "label": "ART"
+              },
+              {
+                "value": "REG",
+                "label": "REG"
+              },
+              {
+                "value": "FEL",
+                "label": "FEL"
+              },
+              {
+                "value": "EXH",
+                "label": "EXH"
+              },
+              {
+                "value": "SW",
+                "label": "SW"
+              }
+            ]
+          },
+          {
+            "key": "digits",
+            "label": "Number width",
+            "type": "select",
+            "default": "3",
+            "options": [
+              {
+                "value": "3",
+                "label": "3 digits (001)"
+              },
+              {
+                "value": "4",
+                "label": "4 digits (0001)"
+              },
+              {
+                "value": "5",
+                "label": "5 digits (00001)"
+              }
+            ]
+          },
+          {
+            "key": "startNumber",
+            "label": "Start number",
+            "type": "number",
+            "default": 1,
+            "min": 1,
+            "max": 100000,
+            "step": 1
+          },
+          {
+            "key": "separator",
+            "label": "Separator",
+            "type": "select",
+            "default": "-",
+            "options": [
+              {
+                "value": "-",
+                "label": "Hyphen (-)"
+              },
+              {
+                "value": "_",
+                "label": "Underscore (_)"
+              },
+              {
+                "value": ".",
+                "label": "Dot (.)"
+              }
+            ]
+          },
+          {
+            "key": "includeCategory",
+            "label": "Include category code",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Adds a category letter such as A, B, C, D to the end of each code."
+          },
+          {
+            "key": "categoryCount",
+            "label": "Categories",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 26,
+            "step": 1
+          },
+          {
+            "key": "batchSize",
+            "label": "Batch size",
+            "type": "number",
+            "default": 30,
+            "min": 5,
+            "max": 200,
+            "step": 5
+          },
+          {
+            "key": "labelsPerEntry",
+            "label": "Labels per entry",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 6,
+            "step": 1,
+            "hint": "One for the work and one for the score sheet is common."
+          },
+          {
+            "key": "randomize",
+            "label": "Shuffle display order",
+            "type": "checkbox",
+            "default": false,
+            "hint": "For judging sheets or wall labels when entry order could reveal submission time."
+          }
+        ],
+        "compute": "var count=Math.max(1,Math.round(Number(v.entryCount)));var digits=Math.max(1,parseInt(v.digits,10)||3);var start=Math.max(1,Math.round(Number(v.startNumber)));var prefix=String(v.prefix||'ART');var sep=String(v.separator||'-');var cats=v.includeCategory?Math.max(1,Math.round(Number(v.categoryCount))):1;var batch=Math.max(1,Math.round(Number(v.batchSize)));var labels=Math.max(1,Math.round(Number(v.labelsPerEntry)));function pad(n){var s=String(n);while(s.length<digits){s='0'+s;}return s;}var firstCode=prefix+sep+pad(start)+(v.includeCategory?sep+'A':'');var lastNumber=start+count-1;var lastCode=prefix+sep+pad(lastNumber)+(v.includeCategory?sep+String.fromCharCode(65+(cats-1)%26):'');var possible=Math.pow(10,digits)*cats;var perCategory=Math.ceil(count/cats);var batches=Math.ceil(count/batch);var collisions=possible>0?count/possible*100:0;var totalLabels=count*labels;return {totalCodes:count,batches:batches,codesPerCategory:perCategory,sampleCode:firstCode,possibleCodes:possible,collisionPct:collisions,totalLabels:totalLabels,lastCode:lastCode,lastNumber:lastNumber};",
+        "results": [
+          {
+            "key": "totalCodes",
+            "label": "Entries coded",
+            "format": "integer",
+            "sub": "Each entry receives one anonymous code"
+          },
+          {
+            "key": "batches",
+            "label": "Batches",
+            "format": "integer",
+            "sub": "At the chosen batch size"
+          },
+          {
+            "key": "codesPerCategory",
+            "label": "Codes per category",
+            "format": "integer",
+            "sub": "Entries per category, rounded up"
+          },
+          {
+            "key": "sampleCode",
+            "label": "First code",
+            "format": "text",
+            "sub": "Starting code in the scheme"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "sampleCode",
+            "label": "First code",
+            "format": "text"
+          },
+          {
+            "key": "lastCode",
+            "label": "Last code",
+            "format": "text"
+          },
+          {
+            "key": "possibleCodes",
+            "label": "Possible combinations",
+            "format": "integer"
+          },
+          {
+            "key": "collisionPct",
+            "label": "Collision share",
+            "format": "percent",
+            "digits": 2
+          },
+          {
+            "key": "codesPerCategory",
+            "label": "Codes per category",
+            "format": "integer"
+          },
+          {
+            "key": "totalLabels",
+            "label": "Labels to print",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.collisionPct > 80",
+            "level": "warn",
+            "text": "The scheme uses most of its available combinations. Increase the number width or start later to leave room for withdrawals and re-entries."
+          },
+          {
+            "when": "v.digits === '3' && Number(v.entryCount) > 500",
+            "level": "info",
+            "text": "More than 500 entries on a three-digit scheme is tight, especially with category codes. Consider four digits for readability and room."
+          },
+          {
+            "when": "v.includeCategory",
+            "level": "info",
+            "text": "Category codes are included. Use them only when the published jury rules route entries by medium and the category does not reveal identity."
+          },
+          {
+            "when": "v.randomize",
+            "level": "ok",
+            "text": "Shuffled display order is enabled. Keep the shuffle list with the organizer so scores can still be matched to codes."
+          }
+        ],
+        "copy": {
+          "title": "BLINDSCORE — ANONYMOUS ENTRY CODE PLAN",
+          "lines": [
+            "Scheme: {prefix}{separator} followed by {digits} digits starting at {startNumber}",
+            "Entries: {entryCount} · categories: {categoryCount} (included: {includeCategory}) · batch size: {batchSize}",
+            "First code: {sampleCode} · last code: {lastCode}",
+            "Possible combinations: {possibleCodes} · collision share: {collisionPct}%",
+            "Codes per category: {codesPerCategory} · batches: {batches} · labels: {totalLabels}"
+          ],
+          "footer": "Keep the code-to-artist mapping in a separate restricted file and never include it in the scoring export."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "weighted jury rubric calculator",
+    "art jury scoring spreadsheet template",
+    "blind review entry code generator",
+    "juror workload calculator",
+    "art show jury tie breaker calculator",
+    "anonymous art submission number generator",
+    "z score normalization jury scores",
+    "craft show judging rubric template",
+    "art exhibition score sheet template",
+    "blind jury scoring calculator",
+    "juror time estimate for art review",
+    "art prize shortlist ranking calculator",
+    "normalized score calculator panel",
+    "anonymous entry codes for art show",
+    "jury scoresheet weighted criteria"
+  ],
+  "guides": [
+    "weighted-jury-rubric-art-show",
+    "juror-workload-review-schedule"
+  ]
+}

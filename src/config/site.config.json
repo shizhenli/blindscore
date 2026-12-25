@@ -1,0 +1,36 @@
+{
+  "slug": "blindscore",
+  "siteId": "G06-blindscore",
+  "brandName": "BlindScore",
+  "tagline": "Anonymous Art Jury Scoring & Shortlist Workflow",
+  "niche": "small juried art shows and craft exhibition organizers",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/blindscore",
+  "ga4MeasurementId": "",
+  "productName": "Small Works Blind Jury Workbook",
+  "productShortName": "Blind Jury Workbook",
+  "productPriceUsd": 29,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3fJuNjic2DFdxkapz9ogZI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "studio-calm",
+  "heroImage": "/images/blindscore-hero.jpg",
+  "guideSlugs": [
+    "weighted-jury-rubric-art-show",
+    "juror-workload-review-schedule"
+  ],
+  "tools": [
+    "/tools/weighted-rubric-calculator/",
+    "/tools/judge-workload-planner/",
+    "/tools/tie-breaker-normalizer/",
+    "/tools/anonymous-id-generator/"
+  ],
+  "theme": {
+    "bg": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "ink": "#18181B",
+    "accent": "#A16207",
+    "accent_soft": "#FEF9C3",
+    "secondary": "#3F3F46"
+  }
+}
